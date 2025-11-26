@@ -1,0 +1,32 @@
+{
+  "2056505077": {
+    "username": "previous_th",
+    "full_name": "Ars br ✆",
+    "registered_at": "2025-11-03T23:19:10.739340",
+    "access_code": "PJ01AVQI",
+    "last_main_menu_message_id": 482,
+    "blocked": false,
+    "unblocked_at": "2025-11-03T23:26:09.853129",
+    "last_state_before_block": {
+      "message_id": 482,
+      "text": "👋 Главное меню Bayzen Bot\n\nВыберите действие:",
+      "keyboard": null
+    },
+    "payment_request_message_id": 484,
+    "just_unblocked": false
+  },
+  "957004128": {
+    "username": "newkov",
+    "full_name": "Newkov",
+    "registered_at": "2025-11-04T00:15:04.159146",
+    "access_code": "X6PBJ6MK",
+    "last_main_menu_message_id": 499
+  },
+  "6725798359": {
+    "username": "lets_zm",
+    "full_name": "~B",
+    "registered_at": "2025-11-05T00:40:53.838490",
+    "access_code": "DYL0RDXC",
+    "last_main_menu_message_id": 521
+  }
+}

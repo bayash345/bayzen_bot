@@ -1,0 +1,34 @@
+{
+  "2056505077": [
+    {
+      "type": "tuesday",
+      "payment_date": "11.11.2025",
+      "period_days": "Суббота, Воскресенье, Понедельник",
+      "items": [
+        {
+          "date": "03.11.2025",
+          "weekday": 0,
+          "withdrawals": 3
+        }
+      ],
+      "total_withdrawals": 3,
+      "created_at": "2025-11-09T21:15:39.213619"
+    }
+  ],
+  "6535923116": [
+    {
+      "type": "saturday",
+      "payment_date": "29.11.2025",
+      "period_days": "Вторник, Среда, Четверг, Пятница",
+      "items": [
+        {
+          "date": "12.12.2025",
+          "weekday": 4,
+          "withdrawals": 4
+        }
+      ],
+      "total_withdrawals": 4,
+      "created_at": "2025-11-26T16:53:52.196727"
+    }
+  ]
+}
